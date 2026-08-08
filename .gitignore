@@ -1,0 +1,27 @@
+# dependencies
+/node_modules
+
+# Next.js
+/.next
+/out
+
+# production
+/build
+
+# local environment (keep the template)
+.env*
+!.env.example
+!.env.seed.example
+
+# tests and tooling
+/coverage
+*.tsbuildinfo
+
+# OS and editors
+.DS_Store
+*.swp
+/AGENTS.md
+
+# demo artifacts
+/results/*.json
+/seed/state.local.json

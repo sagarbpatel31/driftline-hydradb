@@ -1,0 +1,41 @@
+{
+  "name": "driftline",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cross-source incident forensics and adaptive retrieval benchmarks powered by HydraDB.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "benchmark": "tsx scripts/run-benchmark.ts",
+    "benchmark:paired": "tsx scripts/run-paired-benchmark.ts",
+    "hydra:check": "tsx scripts/hydra-check.ts",
+    "ingest:documents": "tsx scripts/ingest-documents.ts",
+    "ingest:fixtures": "tsx scripts/ingest-fixtures.ts",
+    "ingest:posthog-export": "tsx scripts/ingest-posthog-export.ts",
+    "seed:providers": "tsx scripts/seed-providers.ts"
+  },
+  "dependencies": {
+    "next": "16.2.12",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "tsx": "4.22.5",
+    "typescript": "7.0.2",
+    "vitest": "^4.0.0"
+  },
+  "overrides": {
+    "postcss": "8.5.23",
+    "sharp": "0.35.3"
+  }
+}
